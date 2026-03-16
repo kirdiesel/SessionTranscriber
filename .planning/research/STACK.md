@@ -13,7 +13,7 @@
 | Python | 3.10+ | Runtime for CLI tool | Required by `pyannote-audio` and widely supported across OSes | 
 | OpenAI Python SDK | 2.28.0 | Whisper API client for transcription | Official SDK, supports `audio.transcriptions.create` | 
 | pyannote-audio | 4.0.4 | Speaker diarization pipeline | State-of-the-art diarization toolkit with pretrained pipelines | 
-| FFmpeg (system) | 7.1.3 | Audio extraction/format conversion | Industry-standard CLI for media conversion | 
+| FFmpeg (system) | 8.1 | Audio extraction/format conversion | Industry-standard CLI for media conversion | 
 
 ### Supporting Libraries
 

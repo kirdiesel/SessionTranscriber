@@ -15,7 +15,7 @@ Recommended approach: keep the pipeline linear and explicit, enforce input valid
 
 ### Recommended Stack
 
-Use Python 3.10+ with OpenAI SDK 2.28.0, pyannote-audio 4.0.4, and FFmpeg 7.1.3. Supporting libraries are ffmpeg-python 0.2.0, pydub 0.25.1, tqdm 4.67.3, and python-dotenv 1.2.2. FFmpeg must be installed separately; pydub relies on ffmpeg/libav for non-WAV formats.
+Use Python 3.10+ with OpenAI SDK 2.28.0, pyannote-audio 4.0.4, and FFmpeg 8.1. Supporting libraries are ffmpeg-python 0.2.0, pydub 0.25.1, tqdm 4.67.3, and python-dotenv 1.2.2. FFmpeg must be installed separately; pydub relies on ffmpeg/libav for non-WAV formats.
 
 **Core technologies:**
 - OpenAI SDK — Whisper transcription via `audio.transcriptions.create`
