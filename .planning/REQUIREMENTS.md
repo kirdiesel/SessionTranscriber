@@ -8,8 +8,8 @@
 ### Input & Validation
 
 - [ ] **INPT-01**: User can drop a single `.webm` file into `input/` and the tool finds it automatically
-- [ ] **INPT-02**: Tool rejects input files larger than 1 GB with a clear error message
-- [ ] **INPT-03**: Tool rejects videos longer than 90 minutes with a clear error message
+- [ ] **INPT-02**: Tool warns on input files larger than 1 GB and continues
+- [ ] **INPT-03**: Tool warns on videos longer than 90 minutes and continues
 - [ ] **INPT-04**: Tool checks that `ffmpeg` is available on PATH before processing
 - [ ] **INPT-05**: Tool checks that `OPENAI_API_KEY` is set before processing
 
