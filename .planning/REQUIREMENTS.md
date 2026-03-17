@@ -7,27 +7,27 @@
 
 ### Input & Validation
 
-- [ ] **INPT-01**: User can drop a single `.webm` file into `input/` and the tool finds it automatically
-- [ ] **INPT-02**: Tool warns on input files larger than 1 GB and continues
-- [ ] **INPT-03**: Tool warns on videos longer than 90 minutes and continues
-- [ ] **INPT-04**: Tool checks that `ffmpeg` is available on PATH before processing
-- [ ] **INPT-05**: Tool checks that `OPENAI_API_KEY` is set before processing
+- [x] **INPT-01**: User can drop a single `.webm` file into `input/` and the tool finds it automatically
+- [x] **INPT-02**: Tool warns on input files larger than 1 GB and continues
+- [x] **INPT-03**: Tool warns on videos longer than 90 minutes and continues
+- [x] **INPT-04**: Tool checks that `ffmpeg` is available on PATH before processing
+- [x] **INPT-05**: Tool checks that `OPENAI_API_KEY` is set before processing
 
 ### Audio Extraction
 
-- [ ] **EXTR-01**: Tool extracts mono 16 kHz WAV audio from the `.webm` using FFmpeg
+- [x] **EXTR-01**: Tool extracts mono 16 kHz WAV audio from the `.webm` using FFmpeg
 
 ### Chunking
 
-- [ ] **CHNK-01**: Tool splits audio into chunks of <=9 minutes each
-- [ ] **CHNK-02**: Tool outputs chunks in deterministic, ordered filenames (e.g., `chunk_001.wav`)
+- [x] **CHNK-01**: Tool splits audio into chunks of <=9 minutes each
+- [x] **CHNK-02**: Tool outputs chunks in deterministic, ordered filenames (e.g., `chunk_001.wav`)
 
 ### Transcription
 
-- [ ] **TRNS-01**: Tool transcribes each chunk using `whisper-1` with `response_format=verbose_json`
-- [ ] **TRNS-02**: Tool retries failed chunk transcriptions up to 3 times
-- [ ] **TRNS-03**: Tool applies chunk start-time offsets to every transcript segment
-- [ ] **TRNS-04**: Tool merges all chunk transcripts into a single timeline
+- [x] **TRNS-01**: Tool transcribes each chunk using `whisper-1` with `response_format=verbose_json`
+- [x] **TRNS-02**: Tool retries failed chunk transcriptions up to 3 times
+- [x] **TRNS-03**: Tool applies chunk start-time offsets to every transcript segment
+- [x] **TRNS-04**: Tool merges all chunk transcripts into a single timeline
 
 ### Diarization & Alignment
 
@@ -36,8 +36,8 @@
 
 ### Role Mapping & Output
 
-- [ ] **ROLE-01**: If exactly two speakers, map to `Психолог` and `Клиентка`
-- [ ] **ROLE-02**: If more than two speakers, label as `Спикер 1..N`
+- [ ] **ROLE-01**: If exactly two speakers, map to `пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ` and `пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ`
+- [ ] **ROLE-02**: If more than two speakers, label as `пїЅпїЅпїЅпїЅпїЅпїЅ 1..N`
 - [ ] **OUT-01**: Tool writes `output/<video_name>.txt` with timestamps and role labels
 - [ ] **OUT-02**: Output format matches:
   `[HH:MM:SS]` on its own line, then role + text
@@ -70,18 +70,18 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| INPT-01 | Phase 1 | Pending |
-| INPT-02 | Phase 1 | Pending |
-| INPT-03 | Phase 1 | Pending |
-| INPT-04 | Phase 1 | Pending |
-| INPT-05 | Phase 1 | Pending |
-| EXTR-01 | Phase 1 | Pending |
-| CHNK-01 | Phase 1 | Pending |
-| CHNK-02 | Phase 1 | Pending |
-| TRNS-01 | Phase 1 | Pending |
-| TRNS-02 | Phase 1 | Pending |
-| TRNS-03 | Phase 1 | Pending |
-| TRNS-04 | Phase 1 | Pending |
+| INPT-01 | Phase 1 | Complete |
+| INPT-02 | Phase 1 | Complete |
+| INPT-03 | Phase 1 | Complete |
+| INPT-04 | Phase 1 | Complete |
+| INPT-05 | Phase 1 | Complete |
+| EXTR-01 | Phase 1 | Complete |
+| CHNK-01 | Phase 1 | Complete |
+| CHNK-02 | Phase 1 | Complete |
+| TRNS-01 | Phase 1 | Complete |
+| TRNS-02 | Phase 1 | Complete |
+| TRNS-03 | Phase 1 | Complete |
+| TRNS-04 | Phase 1 | Complete |
 | DIAR-01 | Phase 2 | Pending |
 | DIAR-02 | Phase 2 | Pending |
 | ROLE-01 | Phase 2 | Pending |

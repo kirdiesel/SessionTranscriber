@@ -7,7 +7,7 @@
 
 | # | Phase | Goal | Requirements | Success Criteria |
 |---|-------|------|--------------|------------------|
-| 1 | 2/2 | Complete   | 2026-03-17 | 4 |
+| 1 | 2/2 | Complete    | 2026-03-17 | 4 |
 | 2 | Diarization + Roles | Assign speaker IDs and map to roles | DIAR-01..02, ROLE-01..02 | 3 |
 | 3 | Output + UX + Ops | Deliver final file with logging/progress | OUT-01..02, UX-01, LOG-01 | 3 |
 
