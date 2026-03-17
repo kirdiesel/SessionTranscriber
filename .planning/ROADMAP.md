@@ -7,7 +7,7 @@
 
 | # | Phase | Goal | Requirements | Success Criteria |
 |---|-------|------|--------------|------------------|
-| 1 | Ingestion + Transcription | Produce a merged, timestamped transcript from `.webm` | INPT-01..05, EXTR-01, CHNK-01..02, TRNS-01..04 | 4 |
+| 1 | 1/2 | In Progress|  | 4 |
 | 2 | Diarization + Roles | Assign speaker IDs and map to roles | DIAR-01..02, ROLE-01..02 | 3 |
 | 3 | Output + UX + Ops | Deliver final file with logging/progress | OUT-01..02, UX-01, LOG-01 | 3 |
 
@@ -30,7 +30,7 @@
 **Success Criteria:**
 1. Diarization runs successfully and returns speaker segments for the full audio.
 2. Each transcript segment is assigned a speaker by time overlap (no index-based alignment).
-3. Two-speaker sessions map to `Психолог` / `Клиентка`; >2 speakers map to `Спикер 1..N`.
+3. Two-speaker sessions map to `пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ` / `пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ`; >2 speakers map to `пїЅпїЅпїЅпїЅпїЅпїЅ 1..N`.
 
 ### Phase 3: Output + UX + Ops
 **Goal:** Deliver final file with logging and progress feedback
