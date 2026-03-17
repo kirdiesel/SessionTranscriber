@@ -6,6 +6,8 @@ import logging
 from pathlib import Path
 
 from . import config
+from .chunker import split_audio
+from .transcribe import transcribe_chunk
 from .utils import (
     check_api_key,
     check_ffmpeg_available,
@@ -50,7 +52,20 @@ def main() -> None:
         extract_audio(input_path, wav_path)
         logging.info("Аудио извлечено: %s", wav_path)
 
-        # Следующие шаги (чанкинг/транскрибация) реализуются в планах волны 2.
+        chunk_paths = split_audio(wav_path)
+        logging.info("Чанки: %d", len(chunk_paths))
+
+        merged_segments = []
+        chunk_len_sec = config.CHUNK_MINUTES * 60
+        for idx, chunk_path in enumerate(chunk_paths):
+            offset = idx * chunk_len_sec
+            segments = transcribe_chunk(chunk_path, offset)
+            merged_segments.extend(segments)
+
+        merged_segments.sort(key=lambda s: s["start"])
+        logging.info("Сегментов: %d", len(merged_segments))
+
+        # Вывод и диаризация будут добавлены в следующих фазах.
 
     except Exception as exc:  # noqa: BLE001
         logging.error("Ошибка: %s", exc)
