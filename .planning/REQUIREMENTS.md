@@ -36,8 +36,8 @@
 
 ### Role Mapping & Output
 
-- [x] **ROLE-01**: If exactly two speakers, map to `пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ` and `пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ`
-- [x] **ROLE-02**: If more than two speakers, label as `пїЅпїЅпїЅпїЅпїЅпїЅ 1..N`
+- [x] **- [x] **ROLE-01**: If exactly two speakers, map to `Психолог` and `Клиентка`
+- [x] **- [x] **ROLE-02**: If more than two speakers, label as `Спикер 1..N`
 - [x] **OUT-01**: Tool writes `output/<video_name>.txt` with timestamps and role labels
 - [x] **OUT-02**: Output format matches:
   `[HH:MM:SS]` on its own line, then role + text
@@ -84,8 +84,8 @@
 | TRNS-04 | Phase 1 | Complete |
 | DIAR-01 | Phase 2 | Complete |
 | DIAR-02 | Phase 2 | Complete |
-| ROLE-01 | Phase 2 | Complete |
-| ROLE-02 | Phase 2 | Complete |
+| - [x] **ROLE-01**: If exactly two speakers, map to `Психолог` and `Клиентка`
+| - [x] **ROLE-02**: If more than two speakers, label as `Спикер 1..N`
 | OUT-01 | Phase 3 | Complete |
 | OUT-02 | Phase 3 | Complete |
 | UX-01 | Phase 3 | Complete |
