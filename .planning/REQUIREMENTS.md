@@ -31,13 +31,13 @@
 
 ### Diarization & Alignment
 
-- [ ] **DIAR-01**: Tool runs speaker diarization on the full audio to get speaker segments
-- [ ] **DIAR-02**: Tool aligns transcript segments to speaker segments by time overlap
+- [x] **DIAR-01**: Tool runs speaker diarization on the full audio to get speaker segments
+- [x] **DIAR-02**: Tool aligns transcript segments to speaker segments by time overlap
 
 ### Role Mapping & Output
 
-- [ ] **ROLE-01**: If exactly two speakers, map to `��������` and `��������`
-- [ ] **ROLE-02**: If more than two speakers, label as `������ 1..N`
+- [x] **ROLE-01**: If exactly two speakers, map to `��������` and `��������`
+- [x] **ROLE-02**: If more than two speakers, label as `������ 1..N`
 - [ ] **OUT-01**: Tool writes `output/<video_name>.txt` with timestamps and role labels
 - [ ] **OUT-02**: Output format matches:
   `[HH:MM:SS]` on its own line, then role + text
@@ -82,10 +82,10 @@
 | TRNS-02 | Phase 1 | Complete |
 | TRNS-03 | Phase 1 | Complete |
 | TRNS-04 | Phase 1 | Complete |
-| DIAR-01 | Phase 2 | Pending |
-| DIAR-02 | Phase 2 | Pending |
-| ROLE-01 | Phase 2 | Pending |
-| ROLE-02 | Phase 2 | Pending |
+| DIAR-01 | Phase 2 | Complete |
+| DIAR-02 | Phase 2 | Complete |
+| ROLE-01 | Phase 2 | Complete |
+| ROLE-02 | Phase 2 | Complete |
 | OUT-01 | Phase 3 | Pending |
 | OUT-02 | Phase 3 | Pending |
 | UX-01 | Phase 3 | Pending |
