@@ -1,0 +1,6 @@
+openai
+pyannote.audio
+ffmpeg-python
+pydub
+tqdm
+python-dotenv
