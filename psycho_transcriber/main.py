@@ -7,7 +7,13 @@ from pathlib import Path
 
 from . import config
 from .chunker import split_audio
-from .diarize import align_segments, diarize_audio
+from .diarize import (
+    align_segments,
+    apply_overlap_marker,
+    assign_roles,
+    diarize_audio,
+    merge_short_segments,
+)
 from .transcribe import transcribe_chunk
 from .utils import (
     check_api_key,
@@ -69,11 +75,14 @@ def main() -> None:
         try:
             speaker_segments = diarize_audio(wav_path)
             merged_segments = align_segments(merged_segments, speaker_segments)
+            merged_segments = merge_short_segments(merged_segments, threshold_seconds=0.3)
+            merged_segments = assign_roles(merged_segments)
+            merged_segments = apply_overlap_marker(merged_segments)
         except Exception as exc:  # noqa: BLE001
             logging.error("Ошибка диаризации: %s", exc)
             # continue without roles
 
-        # Роли и пост-обработка будут добавлены в следующем плане.
+        # Вывод в файл будет добавлен в фазе 3.
 
     except Exception as exc:  # noqa: BLE001
         logging.error("Ошибка: %s", exc)
