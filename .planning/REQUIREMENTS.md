@@ -38,14 +38,14 @@
 
 - [x] **ROLE-01**: If exactly two speakers, map to `��������` and `��������`
 - [x] **ROLE-02**: If more than two speakers, label as `������ 1..N`
-- [ ] **OUT-01**: Tool writes `output/<video_name>.txt` with timestamps and role labels
-- [ ] **OUT-02**: Output format matches:
+- [x] **OUT-01**: Tool writes `output/<video_name>.txt` with timestamps and role labels
+- [x] **OUT-02**: Output format matches:
   `[HH:MM:SS]` on its own line, then role + text
 
 ### UX & Ops
 
-- [ ] **UX-01**: Tool displays a tqdm progress bar for each pipeline stage
-- [ ] **LOG-01**: Tool logs pipeline stages and errors to `logs/transcriber.log`
+- [x] **UX-01**: Tool displays a tqdm progress bar for each pipeline stage
+- [x] **LOG-01**: Tool logs pipeline stages and errors to `logs/transcriber.log`
 
 ## v2 Requirements
 
@@ -86,10 +86,10 @@
 | DIAR-02 | Phase 2 | Complete |
 | ROLE-01 | Phase 2 | Complete |
 | ROLE-02 | Phase 2 | Complete |
-| OUT-01 | Phase 3 | Pending |
-| OUT-02 | Phase 3 | Pending |
-| UX-01 | Phase 3 | Pending |
-| LOG-01 | Phase 3 | Pending |
+| OUT-01 | Phase 3 | Complete |
+| OUT-02 | Phase 3 | Complete |
+| UX-01 | Phase 3 | Complete |
+| LOG-01 | Phase 3 | Complete |
 
 **Coverage:**
 - v1 requirements: 19 total

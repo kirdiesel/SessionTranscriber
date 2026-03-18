@@ -8,7 +8,7 @@
 | # | Phase | Goal | Requirements | Success Criteria |
 |---|-------|------|--------------|------------------|
 | 1 | 2/2 | Complete    | 2026-03-17 | 4 |
-| 2 | 2/2 | Complete    | 2026-03-18 | 3 | 1/1 | Complete   | 2026-03-18 | Deliver final file with logging/progress | OUT-01..02, UX-01, LOG-01 | 3 |
+| 2 | 2/2 | Complete    | 2026-03-18 | 3 | 1/1 | Complete    | 2026-03-18 | Deliver final file with logging/progress | OUT-01..02, UX-01, LOG-01 | 3 |
 
 ---
 
