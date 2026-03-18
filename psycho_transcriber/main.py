@@ -7,6 +7,7 @@ from pathlib import Path
 
 from . import config
 from .chunker import split_audio
+from .diarize import align_segments, diarize_audio
 from .transcribe import transcribe_chunk
 from .utils import (
     check_api_key,
@@ -65,7 +66,14 @@ def main() -> None:
         merged_segments.sort(key=lambda s: s["start"])
         logging.info("Сегментов: %d", len(merged_segments))
 
-        # Вывод и диаризация будут добавлены в следующих фазах.
+        try:
+            speaker_segments = diarize_audio(wav_path)
+            merged_segments = align_segments(merged_segments, speaker_segments)
+        except Exception as exc:  # noqa: BLE001
+            logging.error("Ошибка диаризации: %s", exc)
+            # continue without roles
+
+        # Роли и пост-обработка будут добавлены в следующем плане.
 
     except Exception as exc:  # noqa: BLE001
         logging.error("Ошибка: %s", exc)
