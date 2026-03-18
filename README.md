@@ -22,7 +22,7 @@ python -m pip install -r requirements.txt
 5. Запустите:
 
 ```bash
-python -m psycho_transcriber.main
+python main.py
 ```
 
 Результат появится в `output/<video_name>.txt`.
