@@ -5,7 +5,7 @@ from __future__ import annotations
 import logging
 import subprocess
 from pathlib import Path
-from typing import List
+from typing import List, Dict
 
 from . import config
 
@@ -88,3 +88,44 @@ def format_timestamp(seconds: float) -> str:
     m = (total % 3600) // 60
     s = total % 60
     return f"{h:02d}:{m:02d}:{s:02d}"
+
+
+def merge_adjacent_by_role(segments: List[Dict[str, object]]) -> List[Dict[str, object]]:
+    if not segments:
+        return segments
+
+    merged: List[Dict[str, object]] = []
+    for seg in segments:
+        role = seg.get("role_label") or "Спикер"
+        if not merged:
+            seg["role_label"] = role
+            merged.append(seg)
+            continue
+
+        prev = merged[-1]
+        prev_role = prev.get("role_label") or "Спикер"
+        if prev_role == role:
+            prev["end"] = seg.get("end", prev.get("end"))
+            prev["text"] = f"{prev.get('text', '')} {seg.get('text', '')}".strip()
+        else:
+            seg["role_label"] = role
+            merged.append(seg)
+    return merged
+
+
+def build_output_lines(segments: List[Dict[str, object]]) -> List[str]:
+    lines: List[str] = []
+    for seg in segments:
+        ts = format_timestamp(float(seg.get("start", 0)))
+        role = seg.get("role_label") or "Спикер"
+        text = str(seg.get("text", "")).strip()
+        lines.append(f"[{ts}]")
+        lines.append(f"{role}:")
+        lines.append(text)
+        lines.append("")
+    return lines
+
+
+def write_output_file(output_path: Path, lines: List[str]) -> None:
+    content = "\n".join(lines) + "\n"
+    output_path.write_text(content, encoding="utf-8-sig")
