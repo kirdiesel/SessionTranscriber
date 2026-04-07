@@ -1,6 +1,13 @@
 openai
-pyannote.audio
+openai-whisper
+torch
+scikit-learn
+numpy
+scipy
+librosa
 ffmpeg-python
 pydub
 tqdm
 python-dotenv
+pytest
+python-telegram-bot

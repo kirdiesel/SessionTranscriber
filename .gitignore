@@ -1,5 +1,44 @@
-__pycache__/
-*.pyc
+# Secrets and local configuration
 .env
-logs/tmp/
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime data
+input/
 output/
+logs/
+
+# Local IDE/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary extraction/work dirs
+.tmp_*/
+*.tmp
+*.log
+
+# Large media artifacts
+*.webm
+*.m4a
+*.wav
+*.mp3
+*.ogg
+*.oga
+*.mp4
+*.mov
+*.mkv
