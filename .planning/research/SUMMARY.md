@@ -18,9 +18,9 @@ Recommended approach: keep the pipeline linear and explicit, enforce input valid
 Use Python 3.10+ with OpenAI SDK 2.28.0, pyannote-audio 4.0.4, and FFmpeg 8.1. Supporting libraries are ffmpeg-python 0.2.0, pydub 0.25.1, tqdm 4.67.3, and python-dotenv 1.2.2. FFmpeg must be installed separately; pydub relies on ffmpeg/libav for non-WAV formats.
 
 **Core technologies:**
-- OpenAI SDK — Whisper transcription via `audio.transcriptions.create`
-- pyannote-audio — diarization pipeline with pretrained models
-- FFmpeg — audio extraction and conversion
+- OpenAI SDK ï¿½ Whisper transcription via `audio.transcriptions.create`
+- pyannote-audio ï¿½ diarization pipeline with pretrained models
+- FFmpeg ï¿½ audio extraction and conversion
 
 ### Expected Features
 
@@ -43,15 +43,15 @@ Use Python 3.10+ with OpenAI SDK 2.28.0, pyannote-audio 4.0.4, and FFmpeg 8.1. S
 A linear pipeline with distinct stages (extract -> chunk -> transcribe -> merge -> diarize -> align -> write) is standard for batch transcription tools. Each stage should be idempotent to allow retries without corrupting intermediate outputs.
 
 **Major components:**
-1. Extraction + chunker — builds valid Whisper inputs
-2. Whisper client — returns timestamped segments
-3. Diarization + alignment — maps speakers to text
+1. Extraction + chunker ï¿½ builds valid Whisper inputs
+2. Whisper client ï¿½ returns timestamped segments
+3. Diarization + alignment ï¿½ maps speakers to text
 
 ### Critical Pitfalls
 
-1. **Missing FFmpeg** — validate `ffmpeg` on PATH before run
-2. **Oversized uploads** — chunk to <=9 minutes to stay under 25 MB
-3. **Diarization access errors** — require Hugging Face token
+1. **Missing FFmpeg** ï¿½ validate `ffmpeg` on PATH before run
+2. **Oversized uploads** ï¿½ chunk to <=9 minutes to stay under 25 MB
+3. **Diarization access errors** ï¿½ require Hugging Face token
 
 ## Implications for Roadmap
 

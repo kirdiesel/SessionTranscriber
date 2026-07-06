@@ -17,12 +17,12 @@ score: 6/6 must-haves verified
 
 | # | Truth | Status | Evidence |
 |---|-------|--------|----------|
-| 1 | При отсутствии .webm или OPENAI_API_KEY процесс останавливается с понятной ошибкой | ? VERIFIED | `find_single_webm` и `check_api_key` выбрасывают RuntimeError |
-| 2 | ffmpeg доступен и используется для извлечения mono 16 kHz WAV | ? VERIFIED | `check_ffmpeg_available`, `extract_audio` вызывает ffmpeg |
-| 3 | Папки input/, output/, logs/ и logs/tmp создаются при запуске | ? VERIFIED | `ensure_dirs()` в setup_logging |
-| 4 | Аудио режется на чанки <=9 минут без overlap и с именами chunk_001.wav | ? VERIFIED | `split_audio` использует CHUNK_MINUTES=9 и `chunk_{idx:03d}` |
-| 5 | Каждый чанк транскрибируется с verbose_json и ретраями 1/2/4s | ? VERIFIED | `transcribe_chunk` response_format=verbose_json, backoffs [1,2,4] |
-| 6 | Таймкоды скорректированы по offset и объединены в единую шкалу | ? VERIFIED | offset = idx*chunk_len_sec, `merged_segments.sort` |
+| 1 | пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ .webm пїЅпїЅпїЅ OPENAI_API_KEY пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ | ? VERIFIED | `find_single_webm` пїЅ `check_api_key` пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ RuntimeError |
+| 2 | ffmpeg пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ mono 16 kHz WAV | ? VERIFIED | `check_ffmpeg_available`, `extract_audio` пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ ffmpeg |
+| 3 | пїЅпїЅпїЅпїЅпїЅ input/, output/, logs/ пїЅ logs/tmp пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ | ? VERIFIED | `ensure_dirs()` пїЅ setup_logging |
+| 4 | пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ <=9 пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ overlap пїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ chunk_001.wav | ? VERIFIED | `split_audio` пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ CHUNK_MINUTES=9 пїЅ `chunk_{idx:03d}` |
+| 5 | пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ verbose_json пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ 1/2/4s | ? VERIFIED | `transcribe_chunk` response_format=verbose_json, backoffs [1,2,4] |
+| 6 | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ offset пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ | ? VERIFIED | offset = idx*chunk_len_sec, `merged_segments.sort` |
 
 **Score:** 6/6 truths verified
 
@@ -30,11 +30,11 @@ score: 6/6 must-haves verified
 
 | Artifact | Expected | Status | Details |
 |----------|----------|--------|---------|
-| `psycho_transcriber/config.py` | базовые настройки | ? EXISTS + SUBSTANTIVE | содержит лимиты и пути |
-| `psycho_transcriber/utils.py` | проверки/ffmpeg/утилиты | ? EXISTS + SUBSTANTIVE | валидации, ffprobe, extract_audio |
-| `psycho_transcriber/chunker.py` | разбиение WAV | ? EXISTS + SUBSTANTIVE | pydub chunking <=9 мин |
-| `psycho_transcriber/transcribe.py` | Whisper с ретраями | ? EXISTS + SUBSTANTIVE | OpenAI SDK, backoff |
-| `psycho_transcriber/main.py` | пайплайн | ? EXISTS + SUBSTANTIVE | вызывает extract, chunk, transcribe |
+| `psycho_transcriber/config.py` | пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ | ? EXISTS + SUBSTANTIVE | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅ |
+| `psycho_transcriber/utils.py` | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ/ffmpeg/пїЅпїЅпїЅпїЅпїЅпїЅпїЅ | ? EXISTS + SUBSTANTIVE | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, ffprobe, extract_audio |
+| `psycho_transcriber/chunker.py` | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ WAV | ? EXISTS + SUBSTANTIVE | pydub chunking <=9 пїЅпїЅпїЅ |
+| `psycho_transcriber/transcribe.py` | Whisper пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ | ? EXISTS + SUBSTANTIVE | OpenAI SDK, backoff |
+| `psycho_transcriber/main.py` | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ | ? EXISTS + SUBSTANTIVE | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ extract, chunk, transcribe |
 
 **Artifacts:** 5/5 verified
 
@@ -73,7 +73,7 @@ None.
 
 ## Human Verification Required
 
-None — all verifiable items checked programmatically.
+None пїЅ all verifiable items checked programmatically.
 
 ## Gaps Summary
 

@@ -62,7 +62,7 @@ Produce a merged, timestamped transcript from `.webm` input (no diarization in t
 <deferred>
 ## Deferred Ideas
 
-- None — discussion stayed within phase scope.
+- None ï¿½ discussion stayed within phase scope.
 </deferred>
 
 ---

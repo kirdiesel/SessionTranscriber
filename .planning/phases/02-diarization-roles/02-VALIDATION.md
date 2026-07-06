@@ -7,7 +7,7 @@ wave_0_complete: false
 created: 2026-03-17
 ---
 
-# Phase 02 — Validation Strategy
+# Phase 02 пїЅ Validation Strategy
 
 > Per-phase validation contract for feedback sampling during execution.
 
@@ -18,7 +18,7 @@ created: 2026-03-17
 | Property | Value |
 |----------|-------|
 | **Framework** | pytest 7.x |
-| **Config file** | none — Wave 0 installs |
+| **Config file** | none пїЅ Wave 0 installs |
 | **Quick run command** | `python -m pytest -q` |
 | **Full suite command** | `python -m pytest` |
 | **Estimated runtime** | ~5 seconds |
@@ -43,14 +43,14 @@ created: 2026-03-17
 | 02-01-03 | 01 | 1 | ROLE-01 | unit | `python -m pytest -q` | W0 | pending |
 | 02-01-04 | 01 | 1 | ROLE-02 | unit | `python -m pytest -q` | W0 | pending |
 
-*Status: pending · green · red · flaky*
+*Status: pending пїЅ green пїЅ red пїЅ flaky*
 
 ---
 
 ## Wave 0 Requirements
 
-- [ ] `tests/test_alignment.py` — overlap alignment and short segment merge
-- [ ] `tests/test_roles.py` — role mapping heuristic
+- [ ] `tests/test_alignment.py` пїЅ overlap alignment and short segment merge
+- [ ] `tests/test_roles.py` пїЅ role mapping heuristic
 - [ ] `pytest` install and minimal config
 
 ---
@@ -59,7 +59,7 @@ created: 2026-03-17
 
 | Behavior | Requirement | Why Manual | Test Instructions |
 |----------|-------------|------------|-------------------|
-| Диаризация на реальном аудио | DIAR-01 | Зависит от модели/данных | Запустить на реальном .webm и проверить выход |
+| пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ | DIAR-01 | пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ/пїЅпїЅпїЅпїЅпїЅпїЅ | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ .webm пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ |
 
 ---
 

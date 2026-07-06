@@ -38,7 +38,7 @@
 
 ### Pitfall 4: Timestamp drift after merge
 
-**What goes wrong:** Output timestamps don’t align with real audio
+**What goes wrong:** Output timestamps donï¿½t align with real audio
 **Why it happens:** Offsets not applied per chunk
 **How to avoid:** Add chunk start time to each segment before merge
 **Warning signs:** Overlapping timestamps or regressions
@@ -115,10 +115,10 @@
 
 ## Sources
 
-- https://github.com/kkroening/ffmpeg-python — FFmpeg must be installed separately
-- https://github.com/jiaaro/pydub — ffmpeg/libav dependency
-- https://platform.openai.com/docs/guides/speech-to-text — 25 MB limit and transcription API
-- https://pypi.org/project/pyannote-audio/ — pipeline usage and token example
+- https://github.com/kkroening/ffmpeg-python ï¿½ FFmpeg must be installed separately
+- https://github.com/jiaaro/pydub ï¿½ ffmpeg/libav dependency
+- https://platform.openai.com/docs/guides/speech-to-text ï¿½ 25 MB limit and transcription API
+- https://pypi.org/project/pyannote-audio/ ï¿½ pipeline usage and token example
 
 ---
 *Pitfalls research for: Local Python audio/video transcription + diarization CLI*

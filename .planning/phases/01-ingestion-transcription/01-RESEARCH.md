@@ -1,4 +1,4 @@
-# Phase 1 Research — Ingestion + Transcription
+# Phase 1 Research ï¿½ Ingestion + Transcription
 
 **Goal:** Produce a merged, timestamped transcript from `.webm` input (no diarization)
 **Date:** 2026-03-17

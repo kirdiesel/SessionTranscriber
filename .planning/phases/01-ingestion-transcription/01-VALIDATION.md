@@ -7,7 +7,7 @@ wave_0_complete: false
 created: 2026-03-17
 ---
 
-# Phase 01 — Validation Strategy
+# Phase 01 ï¿½ Validation Strategy
 
 > Per-phase validation contract for feedback sampling during execution.
 
@@ -18,7 +18,7 @@ created: 2026-03-17
 | Property | Value |
 |----------|-------|
 | **Framework** | pytest 7.x |
-| **Config file** | none — Wave 0 installs |
+| **Config file** | none ï¿½ Wave 0 installs |
 | **Quick run command** | `python -m pytest -q` |
 | **Full suite command** | `python -m pytest` |
 | **Estimated runtime** | ~5 seconds |
@@ -42,15 +42,15 @@ created: 2026-03-17
 | 01-01-02 | 01 | 1 | CHNK-01 | unit | `python -m pytest -q` | W0 | pending |
 | 01-01-03 | 01 | 1 | TRNS-03 | unit | `python -m pytest -q` | W0 | pending |
 
-*Status: pending · green · red · flaky*
+*Status: pending ï¿½ green ï¿½ red ï¿½ flaky*
 
 ---
 
 ## Wave 0 Requirements
 
-- [ ] `tests/test_chunking.py` — stubs for CHNK-01/CHNK-02
-- [ ] `tests/test_offsets.py` — stubs for TRNS-03
-- [ ] `tests/test_validation.py` — stubs for INPT-01..05
+- [ ] `tests/test_chunking.py` ï¿½ stubs for CHNK-01/CHNK-02
+- [ ] `tests/test_offsets.py` ï¿½ stubs for TRNS-03
+- [ ] `tests/test_validation.py` ï¿½ stubs for INPT-01..05
 - [ ] `pytest` install and minimal config
 
 ---

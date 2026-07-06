@@ -7,7 +7,7 @@ wave_0_complete: false
 created: 2026-03-18
 ---
 
-# Phase 03 — Validation Strategy
+# Phase 03 пїЅ Validation Strategy
 
 > Per-phase validation contract for feedback sampling during execution.
 
@@ -18,7 +18,7 @@ created: 2026-03-18
 | Property | Value |
 |----------|-------|
 | **Framework** | pytest 7.x |
-| **Config file** | none — Wave 0 installs |
+| **Config file** | none пїЅ Wave 0 installs |
 | **Quick run command** | `python -m pytest -q` |
 | **Full suite command** | `python -m pytest` |
 | **Estimated runtime** | ~5 seconds |
@@ -43,13 +43,13 @@ created: 2026-03-18
 | 03-01-03 | 01 | 1 | UX-01 | unit | `python -m pytest -q` | W0 | pending |
 | 03-01-04 | 01 | 1 | LOG-01 | unit | `python -m pytest -q` | W0 | pending |
 
-*Status: pending · green · red · flaky*
+*Status: pending пїЅ green пїЅ red пїЅ flaky*
 
 ---
 
 ## Wave 0 Requirements
 
-- [ ] `tests/test_output_format.py` — формат и склейка сегментов
+- [ ] `tests/test_output_format.py` пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
 - [ ] `pytest` install and minimal config
 
 ---
@@ -58,7 +58,7 @@ created: 2026-03-18
 
 | Behavior | Requirement | Why Manual | Test Instructions |
 |----------|-------------|------------|-------------------|
-| Progress bars in console | UX-01 | визуальная проверка | Запустить `python main.py` и убедиться в tqdm |
+| Progress bars in console | UX-01 | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ `python main.py` пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ tqdm |
 
 ---
 

@@ -1,4 +1,4 @@
-# Phase 2 Research — Diarization + Roles
+# Phase 2 Research пїЅ Diarization + Roles
 
 **Goal:** Assign speakers and map to roles
 **Date:** 2026-03-17
@@ -12,7 +12,7 @@ Phase 2 runs diarization on full audio, aligns diarization segments with transcr
 - **Diarization:** Use `pyannote.audio` pipeline on the full WAV (not per-chunk) to get speaker segments.
 - **Alignment:** For each transcript segment, pick speaker with max overlap; tag `[OVERLAP]` when overlap is present.
 - **Short segments:** Merge <=0.3s segments into nearest neighbor.
-- **Role mapping (2 speakers):** Count question marks in first chunk; speaker with more questions = Психолог.
+- **Role mapping (2 speakers):** Count question marks in first chunk; speaker with more questions = пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ.
 - **Fallback:** If diarization fails, continue (no stop) but preserve transcript.
 
 ## Risks / Gotchas

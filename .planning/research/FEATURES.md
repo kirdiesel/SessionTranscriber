@@ -31,7 +31,7 @@
 
 | Feature | Why Requested | Why Problematic | Alternative |
 |---------|---------------|-----------------|-------------|
-| Real-time streaming transcription | Feels “live” | Adds complexity, not required | Offline batch only |
+| Real-time streaming transcription | Feels ï¿½liveï¿½ | Adds complexity, not required | Offline batch only |
 | Multi-format video ingestion | Convenience | Increases codec edge cases | Start with `.webm` |
 | Auto-translation | Broader audience | Changes meaning in clinical context | Keep original language |
 
@@ -59,21 +59,21 @@ Role mapping
 
 ### Launch With (v1)
 
-- [ ] Audio extraction to mono 16 kHz WAV — required for Whisper
-- [ ] Chunking to <=9 minutes — avoids API size limits
-- [ ] Transcription with timestamps — enables alignment
-- [ ] Diarization + role mapping — core value
-- [ ] Output .txt with timestamps — deliverable
+- [ ] Audio extraction to mono 16 kHz WAV ï¿½ required for Whisper
+- [ ] Chunking to <=9 minutes ï¿½ avoids API size limits
+- [ ] Transcription with timestamps ï¿½ enables alignment
+- [ ] Diarization + role mapping ï¿½ core value
+- [ ] Output .txt with timestamps ï¿½ deliverable
 
 ### Add After Validation (v1.x)
 
-- [ ] Optional JSON export — for downstream tooling
-- [ ] Better speaker naming rules — configurable role map
+- [ ] Optional JSON export ï¿½ for downstream tooling
+- [ ] Better speaker naming rules ï¿½ configurable role map
 
 ### Future Consideration (v2+)
 
-- [ ] GUI wrapper — convenience after CLI proves value
-- [ ] Additional input formats — mp4, mkv, wav
+- [ ] GUI wrapper ï¿½ convenience after CLI proves value
+- [ ] Additional input formats ï¿½ mp4, mkv, wav
 
 ## Feature Prioritization Matrix
 
@@ -94,8 +94,8 @@ Role mapping
 
 ## Sources
 
-- https://platform.openai.com/docs/guides/speech-to-text — Whisper file size limits and timestamp options
-- https://pypi.org/project/pyannote-audio/ — diarization pipeline example
+- https://platform.openai.com/docs/guides/speech-to-text ï¿½ Whisper file size limits and timestamp options
+- https://pypi.org/project/pyannote-audio/ ï¿½ diarization pipeline example
 
 ---
 *Feature research for: Local Python audio/video transcription + diarization CLI*

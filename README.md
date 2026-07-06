@@ -32,7 +32,7 @@ python main.py
 
 ```env
 TRANSCRIBE_BACKEND=api
-OPENAI_API_KEY=sk-...
+OPENAI_API_KEY=YOUR_OPENAI_API_KEY
 OPENAI_TRANSCRIBE_MODEL=gpt-4o-transcribe
 POSTPROCESS_LLM_ENABLED=1
 OPENAI_POSTPROCESS_MODEL=gpt-4o-mini
@@ -87,6 +87,10 @@ Telegram-бот отправляет только итоговый `.txt`.
 - [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)
 - [docs/GITHUB_CHECKLIST.md](docs/GITHUB_CHECKLIST.md)
 - [SECURITY.md](SECURITY.md)
+
+## Лицензия
+
+Proprietary. См. [LICENSE](LICENSE). Использование, распространение и модификация — только с письменного согласия правообладателя.
 
 ## Важно перед публикацией
 

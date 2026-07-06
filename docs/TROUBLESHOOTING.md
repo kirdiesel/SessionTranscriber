@@ -6,7 +6,7 @@
 
 ```env
 TRANSCRIBE_BACKEND=api
-OPENAI_API_KEY=sk-...
+OPENAI_API_KEY=YOUR_OPENAI_API_KEY
 ```
 
 Также проверьте, что `OPENAI_API_KEY` не указан дважды. Если ниже в `.env` есть пустой `OPENAI_API_KEY=`, он может затереть заполненный ключ.
@@ -49,7 +49,7 @@ python -m tkinter
 Проверьте `.env`:
 
 ```env
-TELEGRAM_BOT_TOKEN=...
+TELEGRAM_BOT_TOKEN=YOUR_TELEGRAM_BOT_TOKEN
 ```
 
 Также убедитесь, что не запущен другой процесс `telegram_bot.py` с тем же токеном.

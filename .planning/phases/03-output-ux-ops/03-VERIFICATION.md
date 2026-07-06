@@ -17,10 +17,10 @@ score: 4/4 must-haves verified
 
 | # | Truth | Status | Evidence |
 |---|-------|--------|----------|
-| 1 | Файл output/<video_name>.txt записывается в формате с таймкодами и ролями | ? VERIFIED | `build_output_lines` + `write_output_file` |
-| 2 | Пустая строка между репликами, соседние сегменты одного спикера склеены | ? VERIFIED | `merge_adjacent_by_role` + blank line in output |
-| 3 | Progress bars показываются по этапам и по чанкам | ? VERIFIED | tqdm in `main.py` |
-| 4 | logs/transcriber.log содержит этапы и ошибки | ? VERIFIED | logging calls in main + utils warn |
+| 1 | пїЅпїЅпїЅпїЅ output/<video_name>.txt пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ | ? VERIFIED | `build_output_lines` + `write_output_file` |
+| 2 | пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ, пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ | ? VERIFIED | `merge_adjacent_by_role` + blank line in output |
+| 3 | Progress bars пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ | ? VERIFIED | tqdm in `main.py` |
+| 4 | logs/transcriber.log пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ | ? VERIFIED | logging calls in main + utils warn |
 
 **Score:** 4/4 truths verified
 
@@ -55,7 +55,7 @@ score: 4/4 must-haves verified
 
 ## Human Verification Required
 
-None — all verifiable items checked programmatically.
+None пїЅ all verifiable items checked programmatically.
 
 ## Gaps Summary
 

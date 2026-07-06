@@ -17,10 +17,10 @@ score: 4/4 must-haves verified
 
 | # | Truth | Status | Evidence |
 |---|-------|--------|----------|
-| 1 | Диаризация возвращает сегменты спикеров для полного аудио | ? VERIFIED | `diarize_audio` использует pyannote pipeline |
-| 2 | Текстовые сегменты получают speaker_id по max overlap | ? VERIFIED | `align_segments` с overlap вычислением |
-| 3 | Для 2 спикеров роли назначаются по числу вопросов в первом чанке | ? VERIFIED | `assign_roles` считает `?` до CHUNK_MINUTES*60 |
-| 4 | Короткие сегменты <=0.3s сливаются и перекрытия помечаются | ? VERIFIED | `merge_short_segments`, `apply_overlap_marker` |
+| 1 | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ | ? VERIFIED | `diarize_audio` пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ pyannote pipeline |
+| 2 | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ speaker_id пїЅпїЅ max overlap | ? VERIFIED | `align_segments` пїЅ overlap пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ |
+| 3 | пїЅпїЅпїЅ 2 пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ | ? VERIFIED | `assign_roles` пїЅпїЅпїЅпїЅпїЅпїЅпїЅ `?` пїЅпїЅ CHUNK_MINUTES*60 |
+| 4 | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ <=0.3s пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ | ? VERIFIED | `merge_short_segments`, `apply_overlap_marker` |
 
 **Score:** 4/4 truths verified
 
@@ -28,8 +28,8 @@ score: 4/4 must-haves verified
 
 | Artifact | Expected | Status | Details |
 |----------|----------|--------|---------|
-| `psycho_transcriber/diarize.py` | diarization + roles | ? EXISTS + SUBSTANTIVE | функции diarize/align/roles |
-| `psycho_transcriber/main.py` | интеграция | ? EXISTS + SUBSTANTIVE | вызовы diarization + роли |
+| `psycho_transcriber/diarize.py` | diarization + roles | ? EXISTS + SUBSTANTIVE | пїЅпїЅпїЅпїЅпїЅпїЅпїЅ diarize/align/roles |
+| `psycho_transcriber/main.py` | пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ | ? EXISTS + SUBSTANTIVE | пїЅпїЅпїЅпїЅпїЅпїЅ diarization + пїЅпїЅпїЅпїЅ |
 
 **Artifacts:** 2/2 verified
 
@@ -56,7 +56,7 @@ score: 4/4 must-haves verified
 
 ## Human Verification Required
 
-None — all verifiable items checked programmatically.
+None пїЅ all verifiable items checked programmatically.
 
 ## Gaps Summary
 

@@ -1,4 +1,4 @@
-# Phase 3 Research — Output + UX + Ops
+# Phase 3 Research ï¿½ Output + UX + Ops
 
 **Goal:** Deliver final file with logging and progress feedback
 **Date:** 2026-03-18

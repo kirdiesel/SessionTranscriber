@@ -22,10 +22,10 @@ key-files:
     - psycho_transcriber/main.py
 
 key-decisions:
-  - "Ошибка diarization не стопает весь процесс"
+  - "пїЅпїЅпїЅпїЅпїЅпїЅ diarization пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅ"
 
 patterns-established:
-  - "speaker_id назначается по максимальному overlap"
+  - "speaker_id пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ overlap"
 
 requirements-completed: [DIAR-01, DIAR-02]
 
@@ -35,7 +35,7 @@ completed: 2026-03-18
 
 # Phase 2: Diarization + Roles Summary
 
-**Добавлены diarization и alignment по overlap, с обработкой ошибок в main**
+**пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ diarization пїЅ alignment пїЅпїЅ overlap, пїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ пїЅ main**
 
 ## Performance
 
@@ -46,29 +46,29 @@ completed: 2026-03-18
 - **Files modified:** 2
 
 ## Accomplishments
-- Реализована diarize_audio на pyannote
-- Реализован align_segments по overlap
-- Интеграция в main с graceful error handling
+- пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ diarize_audio пїЅпїЅ pyannote
+- пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ align_segments пїЅпїЅ overlap
+- пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ main пїЅ graceful error handling
 
 ## Task Commits
 
 Each task was committed atomically:
 
-1. **Task 1-2: Диаризация + alignment** - `cb5d4c3` (feat)
-2. **Task 3: Интеграция в main** - `e33c3f5` (feat)
+1. **Task 1-2: пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ + alignment** - `cb5d4c3` (feat)
+2. **Task 3: пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ main** - `e33c3f5` (feat)
 
 **Plan metadata:** pending
 
 ## Files Created/Modified
-- `psycho_transcriber/diarize.py` - diarization и alignment
-- `psycho_transcriber/main.py` - вызов diarization
+- `psycho_transcriber/diarize.py` - diarization пїЅ alignment
+- `psycho_transcriber/main.py` - пїЅпїЅпїЅпїЅпїЅ diarization
 
 ## Decisions Made
 None - followed plan as specified.
 
 ## Deviations from Plan
 
-None - plan executed as written (tasks 1-2 объединены в один коммит).
+None - plan executed as written (tasks 1-2 пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ).
 
 ## Issues Encountered
 None.
@@ -78,7 +78,7 @@ None.
 None - no external service configuration required.
 
 ## Next Phase Readiness
-- Готова база для назначения ролей и пост-обработки
+- пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅ пїЅ пїЅпїЅпїЅпїЅ-пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ
 
 ---
 *Phase: 02-diarization-roles*

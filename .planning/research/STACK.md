@@ -75,15 +75,15 @@ python -m pip install ffmpeg-python==0.2.0 pydub==0.25.1 tqdm==4.67.3 python-dot
 
 ## Sources
 
-- https://pypi.org/project/openai/ — SDK version and Python requirement
-- https://pypi.org/project/pyannote-audio/ — package version and Python requirement
-- https://pypi.org/project/ffmpeg-python/ — wrapper version
-- https://pypi.org/project/pydub/ — package version
-- https://pypi.org/project/tqdm/ — package version
-- https://pypi.org/project/python-dotenv/ — package version
-- https://github.com/kkroening/ffmpeg-python — FFmpeg installation responsibility note
-- https://github.com/jiaaro/pydub — ffmpeg/libav dependency note
-- https://www.ffmpeg.org/download.html — latest FFmpeg release
+- https://pypi.org/project/openai/ ï¿½ SDK version and Python requirement
+- https://pypi.org/project/pyannote-audio/ ï¿½ package version and Python requirement
+- https://pypi.org/project/ffmpeg-python/ ï¿½ wrapper version
+- https://pypi.org/project/pydub/ ï¿½ package version
+- https://pypi.org/project/tqdm/ ï¿½ package version
+- https://pypi.org/project/python-dotenv/ ï¿½ package version
+- https://github.com/kkroening/ffmpeg-python ï¿½ FFmpeg installation responsibility note
+- https://github.com/jiaaro/pydub ï¿½ ffmpeg/libav dependency note
+- https://www.ffmpeg.org/download.html ï¿½ latest FFmpeg release
 
 ---
 *Stack research for: Local Python audio/video transcription + diarization CLI*

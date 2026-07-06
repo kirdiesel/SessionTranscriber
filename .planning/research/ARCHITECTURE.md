@@ -144,8 +144,8 @@ User runs main.py
 
 ## Sources
 
-- https://platform.openai.com/docs/guides/speech-to-text — file size limit, transcription endpoint
-- https://pypi.org/project/pyannote-audio/ — diarization pipeline examples
+- https://platform.openai.com/docs/guides/speech-to-text ï¿½ file size limit, transcription endpoint
+- https://pypi.org/project/pyannote-audio/ ï¿½ diarization pipeline examples
 
 ---
 *Architecture research for: Local Python audio/video transcription + diarization CLI*
